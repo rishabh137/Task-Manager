@@ -1,0 +1,11 @@
+.note-field{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.noteList{
+  display: flex;
+  gap: 20px;
+}
